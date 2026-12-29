@@ -1,0 +1,34 @@
+# 环境变量与密钥
+.env
+*.pem
+*.key
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# 模型权重（体积大，改用文档说明下载）
+model/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+
+# 运行时临时文件与测试数据
+picture/
+audio/
+test/
+*.wav
+*.jpg
+*.png
+!docs/*.png
+!docs/*.gif
+
+# IDE 与系统文件
+.vscode/
+.idea/
+.DS_Store

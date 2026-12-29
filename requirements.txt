@@ -1,0 +1,12 @@
+flask
+flask-socketio
+requests
+numpy
+opencv-python
+scipy
+torch
+librosa
+deepface
+transformers
+sounddevice
+python-dotenv
